@@ -51,5 +51,6 @@ BUTTON:
 * [int:ypos]
 * [float:scale]
 * [string:Button text]
+* [t/f using size?]
 * button end
 
