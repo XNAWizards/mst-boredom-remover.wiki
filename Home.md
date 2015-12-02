@@ -15,41 +15,41 @@ Tile characters:
 
 UI CONFIG FORMAT:
 
-start
-{menu 1}
-{menu 2}
-{menu n}
-end
+* start
+* {menu 1}
+* {menu 2}
+* {menu n}
+* end
 
 MENU:
 
-menu start
-[string:texture name]
-[int: xpos]
-[int: ypos]
-[int: thisID]
-menu controls start
-{object 1}
-{object 2}
-{object n}
-menu controls end
-menu end
+* menu start
+* [string:texture name]
+* [int: xpos]
+* [int: ypos]
+* [int: thisID]
+* menu controls start
+* {object 1}
+* {object 2}
+* {object n}
+* menu controls end
+* menu end
 
 TEXT INPUT:
 
-text input start
-[string:texture name]
-[string: active texture name]
-[int: xpos]
-[int: ypos]
-text input end
+* text input start
+* [string:texture name]
+* [string: active texture name]
+* [int: xpos]
+* [int: ypos]
+* text input end
 
 BUTTON:
 
-button start
-[int:xpos]
-[int:ypos]
-[float:scale]
-[string:Button text]
-button end
+* button start
+* [int:xpos]
+* [int:ypos]
+* [float:scale]
+* [string:Button text]
+* button end
 
